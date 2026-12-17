@@ -2,28 +2,66 @@
 <title>Ember & Oak Coffee — Fresh Roasts, Warm Corners</title>
 <style>
 *{margin:0;box-sizing:border-box;font-family:Georgia,serif}body{color:#2b2118;background:#faf6f0}
-nav{display:flex;justify-content:space-between;padding:20px 6%;background:#fff8ef;position:sticky;top:0}
-nav b{font-size:24px}.links a{margin-left:24px;color:#2b2118;text-decoration:none}
-.hero{padding:110px 6%;background:linear-gradient(rgba(43,33,24,.55),rgba(43,33,24,.55)),url(https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600) center/cover;color:#fff;text-align:center}
-.hero h1{font-size:56px;margin-bottom:16px}.hero p{font-size:20px;margin-bottom:28px}
+nav{display:flex;justify-content:space-between;padding:20px 6%;background:#fff8ef;position:sticky;top:0;z-index:9}
+nav b{font-size:24px}.links a{margin-left:22px;color:#2b2118;text-decoration:none}
+.hero{padding:120px 6%;background:linear-gradient(rgba(43,33,24,.5),rgba(43,33,24,.5)),url(https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600) center/cover;color:#fff;text-align:center}
+.hero h1{font-size:58px;margin-bottom:16px}.hero p{font-size:21px;margin-bottom:28px}
 .btn{background:#c47b3a;color:#fff;padding:14px 34px;border-radius:30px;text-decoration:none;font-size:18px}
-section{padding:70px 6%;max-width:1100px;margin:auto}h2{font-size:36px;text-align:center;margin-bottom:36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
-.card{background:#fff;border-radius:16px;padding:28px;box-shadow:0 4px 20px rgba(0,0,0,.06);text-align:center}
-.card img{width:100%;height:180px;object-fit:cover;border-radius:12px;margin-bottom:16px}
-.price{color:#c47b3a;font-size:22px;font-weight:bold}
-footer{background:#2b2118;color:#e8dcc8;text-align:center;padding:40px 6%}
+section{padding:70px 6%;max-width:1150px;margin:auto}h2{font-size:38px;text-align:center;margin-bottom:14px}
+.sub{text-align:center;color:#7a6a58;margin-bottom:38px;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 4px 20px rgba(0,0,0,.07);text-align:center}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:12px;margin-bottom:16px}
+.tag{display:inline-block;background:#f3e2cd;color:#8a5a24;padding:4px 12px;border-radius:20px;font-size:13px;margin-bottom:10px}
+.price{color:#c47b3a;font-size:22px;font-weight:bold;margin-top:8px}
+.band{background:#2b2118;color:#f0e4d0}.band .card{background:#3a2d20;color:#f0e4d0}
+.quote{font-size:19px;line-height:1.6;font-style:italic}.stars{color:#e8a33d;font-size:20px}
+footer{background:#1d150e;color:#e8dcc8;text-align:center;padding:40px 6%}
 form{display:grid;gap:14px;max-width:520px;margin:auto}input,textarea{padding:14px;border:1px solid #ddd;border-radius:10px;font-size:16px}
 button{background:#c47b3a;color:#fff;border:0;padding:14px;border-radius:30px;font-size:17px;cursor:pointer}
 </style></head><body>
-<nav><b>Ember & Oak</b><div class="links"><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a><a href="#contact">Contact</a></div></nav>
-<div class="hero"><h1>Fresh Roasts, Warm Corners</h1><p>Small-batch coffee, baked goods, and a quiet place to land — right in your neighborhood.</p><a class="btn" href="#menu">See the Menu</a></div>
-<section id="menu"><h2>Our Menu</h2><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800"><h3>House Espresso</h3><p>Rich, smooth, chocolate notes.</p><p class="price">$4.50</p></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800"><h3>Oat Milk Latte</h3><p>Silky steamed oat milk, double shot.</p><p class="price">$5.50</p></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800"><h3>Morning Pastry</h3><p>Baked fresh every day at 6 AM.</p><p class="price">$3.75</p></div>
+<nav><b>Ember & Oak</b><div class="links"><a href="#menu">Menu</a><a href="#beans">Beans</a><a href="#brew">Brew Guide</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div></nav>
+<div class="hero"><h1>Fresh Roasts, Warm Corners</h1><p>Twelve coffees, four brew methods, baked goods every morning — find your cup.</p><a class="btn" href="#menu">Explore the Menu</a></div>
+
+<section id="menu"><h2>Our Coffee Menu</h2><p class="sub">From bright and fruity to deep and chocolatey — there is a roast for every mood.</p><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800"><span class="tag">Classic</span><h3>House Espresso</h3><p>Rich, smooth, dark chocolate notes.</p><p class="price">$4.50</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800"><span class="tag">Most Loved</span><h3>Oat Milk Latte</h3><p>Silky steamed oat milk, double shot.</p><p class="price">$5.50</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800"><span class="tag">Strong</span><h3>Flat White</h3><p>Velvety micro-foam, intense flavor.</p><p class="price">$5.00</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517959105821-eaf2591984ca?w=800"><span class="tag">Iced</span><h3>Iced Americano</h3><p>Crisp, clean, over clear ice.</p><p class="price">$4.75</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800"><span class="tag">Slow Brew</span><h3>Pour Over V60</h3><p>Single origin, brewed to order.</p><p class="price">$6.00</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=800"><span class="tag">Sweet</span><h3>Caramel Macchiato</h3><p>Vanilla, steamed milk, caramel drizzle.</p><p class="price">$5.75</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=800"><span class="tag">Seasonal</span><h3>Matcha Latte</h3><p>Ceremonial matcha, creamy and green.</p><p class="price">$6.25</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800"><span class="tag">Bakery</span><h3>Morning Pastry</h3><p>Baked fresh every day at 6 AM.</p><p class="price">$3.75</p></div>
 </div></section>
-<section id="about"><h2>About Us</h2><p style="text-align:center;font-size:18px;line-height:1.7">We roast in small batches every week and bake before sunrise. Whether you need a fast espresso on your way to work or a slow afternoon with a book, there is a corner here for you.</p></section>
+
+<section id="desserts"><h2>Desserts & Bakery</h2><p class="sub">Baked in-house every morning — pair one with your coffee.</p><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800"><span class="tag">Bakery</span><h3>Butter Croissant</h3><p>Flaky, golden, baked at dawn.</p><p class="price">$3.50</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=800"><span class="tag">Signature</span><h3>Matcha Cake</h3><p>Soft sponge, ceremonial matcha cream.</p><p class="price">$5.25</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1524351199678-941a58a3df50?w=800"><span class="tag">Classic</span><h3>Basque Cheesecake</h3><p>Caramelized top, creamy center.</p><p class="price">$5.50</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800"><span class="tag">Italian</span><h3>Tiramisu</h3><p>Espresso-soaked, mascarpone clouds.</p><p class="price">$5.75</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=800"><span class="tag">Colorful</span><h3>Macarons (6 pc)</h3><p>Pistachio, raspberry, vanilla, lemon.</p><p class="price">$7.00</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=800"><span class="tag">Warm</span><h3>Cinnamon Roll</h3><p>Soft swirl, cream cheese glaze.</p><p class="price">$4.25</p></div>
+</div></section>
+<section id="beans" class="band"><h2>Beans From Around the World</h2><p class="sub" style="color:#cbb894"></p><div class="grid">
+<div class="card"><h3>Ethiopia Yirgacheffe</h3><p>Floral, citrus, tea-like brightness.</p></div>
+<div class="card"><h3>Colombia Huila</h3><p>Caramel sweetness, red apple finish.</p></div>
+<div class="card"><h3>Brazil Cerrado</h3><p>Chocolate, hazelnut, low acidity.</p></div>
+<div class="card"><h3>Sumatra Mandheling</h3><p>Earthy, spicy, full body.</p></div>
+</div></section>
+
+<section id="brew"><h2>Four Ways We Brew</h2><p class="sub">Same bean, four personalities.</p><div class="grid">
+<div class="card"><h3>Espresso</h3><p>9 bars of pressure, 27 seconds, pure intensity.</p></div>
+<div class="card"><h3>Pour Over</h3><p>Slow spiral pour, clarity in every sip.</p></div>
+<div class="card"><h3>Cold Brew</h3><p>18 hours steeped, naturally sweet.</p></div>
+<div class="card"><h3>French Press</h3><p>Full immersion, rich and round.</p></div>
+</div></section>
+
+<section id="reviews"><h2>What Guests Say</h2><div class="grid">
+<div class="card"><p class="stars">★★★★★</p><p class="quote">"The oat latte here ruined all other coffee for me."</p><p>— Sarah M.</p></div>
+<div class="card"><p class="stars">★★★★★</p><p class="quote">"Cozy corner, fast wifi, and the pour over is art."</p><p>— Daniel K.</p></div>
+<div class="card"><p class="stars">★★★★★</p><p class="quote">"I bring every visiting friend here. Never misses."</p><p>— Priya R.</p></div>
+</div></section>
+
 <section id="visit"><h2>Visit Us</h2><p style="text-align:center;font-size:18px;line-height:1.9">128 Maple Street<br>Mon–Fri 7:00–19:00 · Sat–Sun 8:00–18:00<br>hello@emberandoak.example</p></section>
 <section id="contact"><h2>Book a Table / Ask Us</h2><form onsubmit="alert('Thanks! We will reply soon.');return false"><input placeholder="Your name" required><input type="email" placeholder="Your email" required><textarea placeholder="Your message" rows="4"></textarea><button>Send Message</button></form></section>
 <footer>Ember & Oak Coffee — sample website built by sevenlensai</footer></body></html>
